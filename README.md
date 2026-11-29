@@ -44,7 +44,7 @@
 | 🚀 | **Lancer League** à distance, même si le Riot Client est fermé, sans cliquer sur « Jouer » |
 | 🎮 | **Choisir le mode de jeu** et tes **deux rôles** |
 | 🔎 | **Lancer ou annuler la recherche**, avec le chrono et le temps estimé |
-| ✅ | **Accepter la partie trouvée** : un bip (et une vibration sur Android) te prévient |
+| ✅ | **Accepter la partie trouvée** : un bip (et une vibration sur Android) te prévient, et l'écran du téléphone reste allumé pendant la recherche pour ne pas la rater |
 | 🚫 | **Bannir** un champion : tous ceux qui ne sont pas déjà bannis |
 | 🔒 | **Choisir ton champion** : recherche par nom et **filtre par poste** (haut, jungle, milieu, bas, support), comme dans le client. Seuls les champions vraiment jouables sont proposés (ni bannis, ni pris, et possédés en classée) |
 | 👀 | **Suivre toute la sélection** en direct : bans, choix des deux équipes, intentions de tes alliés, minuteur |
