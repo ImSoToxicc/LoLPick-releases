@@ -39,7 +39,7 @@
 
 ## ✨ Ce que tu peux faire depuis ton téléphone
 
-| | |
+| | Fonction |
 | :---: | --- |
 | 🚀 | **Lancer League** à distance, même si le Riot Client est fermé, sans cliquer sur « Jouer » |
 | 🎮 | **Choisir le mode de jeu** et tes **deux rôles** |
@@ -127,7 +127,7 @@ Tout ce dont LoLPick a besoin est embarqué dans ce seul fichier : il n'y a rien
 
 ## 📋 Configuration requise
 
-| | |
+| | Ce qu'il faut |
 | --- | --- |
 | 💻 **PC** | Windows 10 ou 11 (64 bits) avec le client League of Legends officiel de Riot |
 | 📱 **Téléphone** | Android ou iPhone, n'importe quel navigateur récent |
