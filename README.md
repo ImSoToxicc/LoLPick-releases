@@ -46,7 +46,7 @@
 | 🔎 | **Lancer ou annuler la recherche**, avec le chrono et le temps estimé |
 | ✅ | **Accepter la partie trouvée** : un bip (et une vibration sur Android) te prévient |
 | 🚫 | **Bannir** un champion : tous ceux qui ne sont pas déjà bannis |
-| 🔒 | **Choisir ton champion** : recherche, filtres par classe, favoris. Seuls les champions vraiment jouables sont proposés (ni bannis, ni pris, et possédés en classée) |
+| 🔒 | **Choisir ton champion** : recherche par nom et **filtre par poste** (haut, jungle, milieu, bas, support), comme dans le client. Seuls les champions vraiment jouables sont proposés (ni bannis, ni pris, et possédés en classée) |
 | 👀 | **Suivre toute la sélection** en direct : bans, choix des deux équipes, intentions de tes alliés, minuteur |
 | ✨ | Changer tes **sorts d'invocateur**, utiliser le **banc et la relance** en ARAM |
 | 🔁 | **Rejouer** en un clic à la fin de la partie |
