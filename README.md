@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ImSoToxicc/LoLPick-releases/releases/latest"><img src="https://img.shields.io/github/v/release/ImSoToxicc/LoLPick-releases?label=version&color=0ac8b9" alt="Version"></a>
+  <a href="https://github.com/ImSoToxicc/LoLPick-releases/releases/latest"><img src="https://img.shields.io/badge/version-v1.4.0-0ac8b9" alt="Version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0b1220" alt="Windows 10 et 11">
   <img src="https://img.shields.io/badge/installation-aucune-0b1220" alt="Aucune installation">
   <img src="https://img.shields.io/badge/prix-gratuit-0b1220" alt="Gratuit">
